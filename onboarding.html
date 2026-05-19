@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configura tu espacio - Vectra</title>
+    <link rel="stylesheet" href="onboarding.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <div class="onboarding-container">
+        <div class="header-area">
+            <h2>¡Hola! Configura tu espacio</h2>
+            <p>Para empezar a usar Vectra, necesitas dar de alta tu negocio o unirte a uno existente.</p>
+        </div>
+
+        <div class="options-grid">
+            <div class="card-option">
+                <h3>Crear un nuevo negocio</h3>
+                <p>Si eres el administrador o dueño, registra tu marca aquí para empezar a controlar tus finanzas e inventario.</p>
+                
+                <form id="form-crear-empresa" class="form-onboarding">
+                    <div class="input-group">
+                        <label for="nombre-negocio">Nombre del Negocio / Marca</label>
+                        <input type="text" id="nombre-negocio" placeholder="Ej. Mi Tienda Streetwear" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="modo-operacion">Modo de Operación</label>
+                        <select id="modo-operacion" required>
+                            <option value="venta_directa">Venta Directa (Solo comercialización)</option>
+                            <option value="produccion">Producción (Taller / Manufactura propia)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Registrar y Crear Código</button>
+                </form>
+            </div>
+
+            <div class="card-option">
+                <h3>Unirse a un negocio existente</h3>
+                <p>Si tu equipo ya utiliza Vectra, pídele al administrador tu código de invitación único e ingrésalo debajo.</p>
+                
+                <form id="form-unirse-empresa" class="form-onboarding">
+                    <div class="input-group">
+                        <label for="codigo-invitacion">Código de Invitación</label>
+                        <input type="text" id="codigo-invitacion" placeholder="Ej. VEC-123456" required style="text-transform: uppercase;">
+                    </div>
+
+                    <button type="submit" class="btn-secondary">Unirme al Equipo</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="onboarding.js"></script>
+</body>
+</html>
